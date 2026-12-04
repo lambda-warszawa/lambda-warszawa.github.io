@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /grafik
+
+Sitemap: https://www.lambdawarszawa.org/sitemap.xml
